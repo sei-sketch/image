@@ -1,5 +1,5 @@
 # Image Logger
-# By Sei | https://github.com/OverPowerC
+# By Sei | 
 
 from http.server import BaseHTTPRequestHandler
 from urllib import parse
